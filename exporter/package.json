@@ -2,7 +2,7 @@
   "name": "exporter",
   "version": "1.0.0",
   "license": "MPL-2.0",
-  "author": "Kaleidos INC Sucursal en España SL",
+  "author": "Kaleidos INC Sucursal en Espa\u00f1a SL",
   "private": true,
   "packageManager": "pnpm@11.5.3+sha512.7ac1c919341c213a34dc0d02afb7143c5c26ac26ee8c4782deea821b8ac64d2134a081fd8941dae6e29bbb48f58dfc2b7fbceeccc07cb2f09d219d342a4969ed",
   "repository": {
@@ -32,8 +32,8 @@
     "clear:shadow-cache": "rm -rf .shadow-cljs && rm -rf target",
     "watch:app": "pnpm run clear:shadow-cache && clojure -M:dev:shadow-cljs watch main",
     "watch": "pnpm run watch:app",
-    "build:app": "clojure -M:dev:shadow-cljs release main",
-    "build": "pnpm run clear:shadow-cache && pnpm run build:app",
+    "build:app": "node init && clojure -M:dev:shadow-cljs release main",
+    "build": "node init && pnpm run clear:shadow-cache && pnpm run build:app",
     "fmt": "cljfmt fix --parallel=true src/",
     "check-fmt": "cljfmt check --parallel=true src/",
     "lint": "clj-kondo --parallel --lint src/"

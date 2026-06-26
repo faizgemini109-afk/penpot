@@ -2,7 +2,7 @@
   "name": "@penpot/library",
   "version": "1.2.0-RC1",
   "license": "MPL-2.0",
-  "author": "Kaleidos INC Sucursal en España SL",
+  "author": "Kaleidos INC Sucursal en Espa\u00f1a SL",
   "packageManager": "pnpm@11.7.0+sha512.19cc852c120c7125760f2443ee6be0ca5b40f9f50598de1a09a1f177503e010e57c23c77646e01e761de59bf874fb22a3398c33ab9691fc13eb946b6f0f4d620",
   "type": "module",
   "repository": {
@@ -24,8 +24,8 @@
   },
   "scripts": {
     "clear:shadow-cache": "rm -rf .shadow-cljs",
-    "build": "pnpm run clear:shadow-cache && clojure -M:dev:shadow-cljs release library",
-    "build:bundle": "./scripts/build",
+    "build": "node init && pnpm run clear:shadow-cache && clojure -M:dev:shadow-cljs release library",
+    "build:bundle": "node init && ./scripts/build",
     "fmt": "cljfmt fix --parallel=true src/ test/",
     "check-fmt": "cljfmt check --parallel=true src/ test/",
     "lint": "clj-kondo --parallel --lint src/",
